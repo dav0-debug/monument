@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 963aaa1ae868b0140b6456db09120440, type: 3}
+  m_Name: EasyAR Settings
+  m_EditorClassIdentifier: EasyAR.Sense::easyar.EasyARSettings
+  InitializeOnStartup: 1
+  LicenseKey: ybAu5c2jNvnVxS1zh4gxZcwU9RwvlN4tKqMGnvmCGM7Nkh7T+Z8JnrbTDtXiyEyJtMRF/OucHNXg3x7T4dNRnuGQDsjpgzbZ9bgZnrbAUZ7gmB7Z4oIYz67LJseukwjS6J0Y9eiCX4bXrFGe+pAP1e2fCc+uyyae754Q0fmfFMj10yCQroER3fiXEs7hgl+G19MK1eKVEsv/01Ge4ZAentHdX9HjlQjQ6YJfhtfTDtnighiSxZwc2+mlD93vmhTS69NRnv+UE8/p3z7Q44QZ7umSEtvimAnV459fkK6CGNL/lFPu6ZISzuiYE9uu3V/P6Z8O2aK+H9bpkgno/pAe1+WfGp6g0w7Z4oIYkt+ED9rtkhjo/pAe1+WfGp6g0w7Z4oIYkt+BHM7/lC7M7YUU3eC8HMyu3V/P6Z8O2aK8EsjlnhPo/pAe1+WfGp6g0w7Z4oIYksiUE8/pog3d+Jgc0MGQDZ6g0w7Z4oIYks+wOej+kB7X5Z8antHdX9n0gRTO6aUU0emiCd3hgV+G4oQR0KDTFM/Anh7d4NNH2u2dDtnx3Qae7oQT2OCUNNj/00fnrpIS0aK2GNLpixTPorwS0vmcGNL4gl/hoNML3f6YHNL4gl+G19Me0+GcCNLlhQSe0d1fzOCQCdrjgxDPrssmnu2fGc7jmBme0d1f0eOVCNDpgl+G19MO2eKCGJLFnBzb6aUP3e+aFNLr01Ge/5QTz+nfPtDjhBnu6ZIS2+KYCdXjn1+QroIY0v+UU+7pkhLO6JgT267dX8/pnw7Zor4f1umSCej+kB7X5Z8anqDTDtnighiS34QP2u2SGOj+kB7X5Z8anqDTDtnighiS34Eczv+ULszthRTd4LwczK7dX8/pnw7ZorwSyOWeE+j+kB7X5Z8anqDTDtnighiSyJQTz+miDd34mBzQwZANnqDTDtnighiSz7A56P6QHtflnxqe0d1f2fSBFM7ppRTR6aIJ3eGBX4bihBHQoNMUz8CeHt3g00fa7Z0O2fHdBp7uhBPY4JQ02P/TR+eu0yCQrocczuWQE8j/00fnrpIS0eGEE9X4iF/hoNMN0O2FG9P+nA6etqpf1eOCX+Gg0xDT6IQR2f/TR+eughjS/5RT9eGQGtnYgxzf55gT267dX8/pnw7ZorIR0/mVL9nvnhrS5YUU0+LTUZ7/lBPP6d8v2e+eD9jlnxqeoNMO2eKCGJLDkxfZ74Upzu2SFtXill+QroIY0v+UU+/5gxvd75Qpzu2SFtXill+QroIY0v+UU+/8kA/P6aIN3fiYHNDBkA2eoNMO2eKCGJLBngnV458pzu2SFtXill+QroIY0v+UU/jpnw7Z34EcyOWQEfHtgV+QroIY0v+UU//NtSnO7ZIW1eKWX+Gg0xjE/JgP2diYENnfhRzR/NNH0vmdEZCumA7w45Ic0K7LG93gghjB0YwJw9Ejvt6UpooZAVaeY31SHA1mtwtPeSGMLsBUvmHaW7LKUwxfZB25CX8FinY7vpmuTtyiZwUXaKpfDcEsxhe084i2dWod+gA6+1ZEdEN2GZ5HZOljMp8kXGk8NmGTaT2kS0sBr8Km7/2EbPqYOIybufrMDLDtEUZ6p6Lzzq0z/545gyO3lMum5g0PUZbpRLrZUb6HW0N/YGhe/q0+m9B0ucYX2Rmhee2jg5m1Lv196vM2ZWOlD7Omt4Nm+6mkuC31mcylI/wdjr5V2BYiVbJWu9BVAgXjtYBKgwj69lWhxiNMxUCiL07p+4ZV0InEM4asiPpD7UU+SCRkZHmM8X28
+  VerifyLicenseWhenBuild: 1
+  UnityXR:
+    ARFoundationSupport: 1
+    UnityXRAutoSwitch:
+      Editor:
+        DisableARSession: 1
+      Player:
+        Enable: 1
+        EnableIfDesktop: 1
+        EnableIfMobileAROnStartup: 1
+        DisableIfNonMobileARPostStartup: 1
+        RestoreARSessionWhenDisabled: 1
+  GlobalMegaBlockLocalizationServiceConfig:
+    AppID: 
+    ServerAddress: 
+    APIKey: 
+    APISecret: 
+  GlobalMegaLandmarkLocalizationServiceConfig:
+    AppID: 
+    ServerAddress: 
+    APIKey: 
+    APISecret: 
+  GlobalSpatialMapServiceConfig:
+    AppID: 
+    APIKey: 
+    APISecret: 
+  GlobalCloudRecognizerServiceConfig:
+    AppID: 
+    ServerAddress: 
+    APIKey: 
+    APISecret: 
+  GizmoConfig:
+    ImageTarget:
+      EnableImageFile: 1
+      EnableTargetDataFile: 1
+      EnableTarget: 1
+      EnableTexture2D: 1
+    ObjectTarget:
+      Enable: 1
+  ARCoreSDK: 0
+  Verify32bitOnlyARCoreWhenBuild: 1
+  AREngineSDK: 0
+  WorkaroundForUnity:
+    GenerateXMLDoc: 1
+    URP17RG_IOS_Glitches_Partial: 1
+  libVariants:
+    Android: 0
+    IOS: 0
+  permissions:
+    Camera: 1
+    AndroidMicrophone: 1
+    Location: 1
+  useBundledONNXRuntime: 1

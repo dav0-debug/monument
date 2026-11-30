@@ -1,0 +1,22 @@
+/* Светлая тема */
+:root {
+    --background-color: #FFFFFF;
+    --text-color: #000000;
+    --button-color: #CCCCCC;
+}
+
+.button {
+    background-color: var(--button-color);
+    color: var(--text-color);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.button:hover {
+    background-color: #BBBBBB;
+}
+
+#main-title {
+    font-size: 24px;
+    color: var(--text-color);
+}
