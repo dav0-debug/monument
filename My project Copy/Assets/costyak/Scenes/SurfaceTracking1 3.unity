@@ -19117,11 +19117,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Session: {fileID: 762908143}
-  models:
-  - {fileID: 566064843}
   surfaceLayer:
     serializedVersion: 2
     m_Bits: 4294967295
+  touchRoot: {fileID: 1137506421}
+  models:
+  - {fileID: 566064843}
+  maxScale: 2.5
+  safeDistance: 0.1
+  shrinkFactor: 0.95
 --- !u!4 &818665406
 Transform:
   m_ObjectHideFlags: 0
